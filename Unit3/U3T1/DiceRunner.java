@@ -1,3 +1,4 @@
+package U3T1;
 public class DiceRunner {
     public static void main(String[] args) {
         Dice dice1 = new Dice(6);
